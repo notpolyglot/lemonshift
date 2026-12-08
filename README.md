@@ -59,3 +59,4 @@ LemonShift is part of a little collection of minimal, slightly goofy macOS apps.
 | [🍋 LemonFile](https://github.com/notpolyglot/lemonfile) | A minimal file explorer for macOS |
 | [🍋 LemonSmartNotes](https://github.com/notpolyglot/lemonsmartnotes) | Menu-bar notes with next-morning reminders |
 | **🍋 LemonShift** | Blue light filter |
+| [🍋 LemonMusic](https://github.com/notpolyglot/lemonmusic) | Light, fast music player for a folder of music |
