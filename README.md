@@ -46,8 +46,8 @@ See [`docs/`](docs/README.md): [how it works](docs/architecture.md), [building](
 
 LemonShift is part of a little collection of minimal, slightly goofy macOS apps.
 
-| App | What it is | |
-|---|---|---|
-| [🍋 LemonFile](https://github.com/notpolyglot/lemonfile) | A minimal file explorer for macOS | |
-| [🍋 LemonSmartNotes](https://github.com/notpolyglot/lemonsmartnotes) | Menu-bar notes with next-morning reminders | |
-| **🍋 LemonShift** | Blue light filter | **you are here** |
+| App | What it is |
+|---|---|
+| [🍋 LemonFile](https://github.com/notpolyglot/lemonfile) | A minimal file explorer for macOS |
+| [🍋 LemonSmartNotes](https://github.com/notpolyglot/lemonsmartnotes) | Menu-bar notes with next-morning reminders |
+| **🍋 LemonShift** | Blue light filter |
