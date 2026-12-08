@@ -9,6 +9,10 @@ A tiny menu-bar blue light filter for macOS. In the evening it gently warms your
 > [!NOTE]
 > **This app is vibe coded.** It was built by describing what I wanted to an AI coding assistant ([Claude Code](https://claude.com/claude-code)) and iterating on the results. It works and I use it, but expect rough edges, and read the code before trusting it with anything important.
 
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="LemonShift settings: turn on at 21:00, off at 07:00, start at 60%, end at 85%, warm up over 1 hour" width="420">
+</p>
+
 ## Features
 
 - **Schedule with a warm-up:** turns on at 21:00 at 60%, warms gradually to 85% over an hour, and turns off at 07:00 with a gentle 20-minute fade. Every value is adjustable in Settings.
